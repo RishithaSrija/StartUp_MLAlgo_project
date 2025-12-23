@@ -1,0 +1,98 @@
+/* MAIN APP BACKGROUND */
+.stApp {
+    background:
+        /* Startup background image (CENTERED) */
+        url("assets/finan_back.jpg") no-repeat center center,
+
+        /* Cash sticker */
+        url("https://cdn-icons-png.flaticon.com/512/2331/2331941.png") no-repeat 40px 120px,
+
+        /* Rocket / startup */
+        url("https://cdn-icons-png.flaticon.com/512/921/921490.png") no-repeat calc(100% - 120px) 100px,
+
+        /* Lady / business */
+        url("https://cdn-icons-png.flaticon.com/512/1995/1995574.png") no-repeat 60px calc(100% - 180px),
+
+        /* Idea bulb (bottom-right) */
+        url("https://cdn-icons-png.flaticon.com/512/452/452305.png") no-repeat calc(100% - 100px) calc(100% - 160px),
+
+        /* Soft gradient base */
+        linear-gradient(135deg, #fff7ed 0%, #edbc8c 45%, #caeba0 100%);
+
+    background-size:
+        700px auto,   /* startup image size (NOT stretched) */
+        80px,         /* cash */
+        90px,         /* rocket */
+        85px,         /* lady */
+        65px,         /* bulb */
+        cover;
+
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+}
+/* CONTENT ABOVE OVERLAY */
+.stApp > * {
+    position: relative;
+    z-index: 1;
+}
+/* CARD STYLE */
+.card {
+    background-color: #e5f3a8;
+    padding: 24px;
+    border-radius: 20px;
+    margin-bottom: 28px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+    border: 3px dashed #face60;
+}
+
+/* HEADINGS */
+h1 { font-size: 36px; }
+h2 { font-size: 26px; }
+h3 { font-size: 22px; }
+
+p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* METRIC BOXES */
+div[data-testid="metric-container"] {
+    background: #ecfeff;
+    border-radius: 16px;
+    padding: 16px;
+    box-shadow: 0 6px 12px rgba(14, 116, 144, 0.25);
+    border-left: 6px solid #22d3ee;
+}
+
+/* PREDICTION BOX */
+.prediction-box {
+    background: linear-gradient(135deg, #fb7185, #560ce9);
+    color: white;
+    padding: 18px;
+    border-radius: 18px;
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* FULL WIDTH TEXT AREA */
+textarea {
+    width: 100% !important;
+    min-height: 220px !important;
+    font-size: 16px;
+    padding: 14px;
+    border-radius: 14px;
+}
+
+/* FULL WIDTH SLIDER */
+div[data-testid="stSlider"] {
+    width: 100% !important;
+}
+/* MAIN CONTENT WIDTH CONTROL */
+.main-container {
+    max-width: 1100px;      /* controls left-right gap */
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 40px;
+    padding-right: 40px;
+}
